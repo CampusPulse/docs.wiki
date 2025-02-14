@@ -13,3 +13,6 @@ This project consists of several repositories:
 * https://github.com/CampusPulse/event-ingest-public-worker/ - The Github actions that run the scraper periodically and send the data to the API
 * https://github.com/CampusPulse/events-api - The API that handles and processes the data and serves the endpoints
 * https://github.com/CampusPulse/events-frontend - The frontend website visible on https://events.campuspulse.app
+
+
+Note: The data scraping pipeline in use here has been adapted (several times) and is originally based on the open source pipeline that was used to run the vaccinatethestates vaccine finder website during COVID. There are likely references to vaccines, housing, and various other incorrect documentation throughout the scraper portions of the project. Help is absolutely wanted in cleaning these old references up, so feel free to open a Pull Request
