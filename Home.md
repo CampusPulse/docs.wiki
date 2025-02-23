@@ -8,6 +8,11 @@ The CampusPulse Homepage (https://campuspulse.app) is primarily used as a hub, l
 
 It is essentially a student-built campus resource hub
 
+Below is a diagram outlining the various CampusPulse projects and the repositories they are part of
+
+![CampusPulse map](https://github.com/user-attachments/assets/edf892c5-29f7-4cc7-94c8-714b96021553)
+
+
 
 
 ## How to help
